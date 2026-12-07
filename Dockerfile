@@ -1,4 +1,4 @@
-FROM ghcr.io/biodiversity-cz/php-fpm-noroot-socket:main@sha256:4f2e5273374a53ed603c2bd4eefb7a547b19913ab5e67068dd9906a4905f9257
+FROM ghcr.io/biodiversity-cz/php-fpm-noroot-socket:main@sha256:6fc5509ba47c69d77df43d263bc7ab90efc01240290705c37f9dcc7ce90f336e
 USER root
 
 RUN  apt-get update && apt-get dist-upgrade -y && \
